@@ -49,4 +49,53 @@ class Main5{
         System.out.println(ch);
     }
 }
+7.EQUAL OR NOT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0){
+            System.out.println("Equal");
+         }else{
+             System.out.println("Not Equal");
+     }    
+        
+    }
+}
+8.GREATER NO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(a>b){
+            System.out.printf("%d is greater",a);
+        }else{
+            System.out.printf("%d is smaller",b);
+            
+        }
+        
+    }
+}
+9.POSITIVE NEGATIVE ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a>0){
+            System.out.println("POSITIVE");
+            
+        }else if(a<0){
+            System.out.println("NEGATIVE");
+        }
+        else{
+            System.out.println("zero");
+        }
+        
+    }
+}
+
 
