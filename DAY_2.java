@@ -51,7 +51,7 @@ class Main5{
 }
 7.EQUAL OR NOT
 import java.util.*;
-class Main{
+class Main6{
     public static void main(String[] args){
         Scanner sc= new Scanner(System.in);
         int a=sc.nextInt();
@@ -65,7 +65,7 @@ class Main{
 }
 8.GREATER NO
 import java.util.*;
-public class Main{
+public class Main7{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int a=sc.nextInt();
@@ -81,7 +81,7 @@ public class Main{
 }
 9.POSITIVE NEGATIVE ZERO
 import java.util.*;
-public class Main{
+public class Main8{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int a=sc.nextInt();
@@ -97,5 +97,86 @@ public class Main{
         
     }
 }
+10.DIVISBLE
+import java.util.*;
+public class Main9{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+       
+        
+        if(a%3==0){
+            System.out.println("DIVISIBLE BY 3");
+        }else{
+            int b=a%3;
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS"+b);
+        }
+        
+    }
+}
+11.HIHELLO
+import java.util.*;
+public class Main10{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+       
+        
+        if(a%3==0){
+            System.out.print("Hi");
+        }if(a%5==0){
+            System.out.print("Hello");
+        }
+    }
+}
+12.LEAP YEAR OR NOT
+import java.util.*;
+public class Main11{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a%400==0||a%4==0&&a%100!=0){
+            System.out.print("Leap year");
+        }else{
+            System.out.print("Not leap year");
+        }
+    }
+}
+13.ELECTRICITY BILL
+import java.util.Scanner;
+
+class Main12 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int units;
+        double bill;
+
+        System.out.print("Enter the units: ");
+        units = sc.nextInt();
+
+        if (units <= 100) {
+            bill = units * 10;
+        }
+        else if (units <= 200) {
+            bill = units * 15;
+        }
+        else if (units <= 300) {
+            bill = units * 20;
+        }
+        else {
+            bill = units * 25;
+        }
+
+        System.out.println("Electricity Bill = Rs." + bill);
+    }
+}
+    
+
+
+
+
+
 
 
