@@ -113,9 +113,213 @@ public class Main
 	    System.out.print(arr[i]+" ");
 	    
 	
-	
+	}
+
 }
-}8
+//5
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int sum=0;
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++){
+	       arr[i]=sc.nextInt();
+           sum+=arr[i];
+	   
+	    }
+	    
+	    System.out.print("the sum ="+sum);
+	}
+    
+}
+//6
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    
+	    int oddcount=0 ,evencount=0;
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++){
+	       arr[i]=sc.nextInt();
+	       if(arr[i]%2==0){
+	           evencount++;
+	       }else{
+	           oddcount++;
+	       }
+           
+	   
+	    }
+	    
+	    System.out.println("oddcount = "+oddcount);
+	    System.out.println("evencount = "+evencount);
+	    
+	}
+    
+}
+//7
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        int temp;
+
+        temp = a;
+        a = b;
+        b = temp;
+
+        System.out.println("After swapping:");
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+    }
+}
+//8
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a=a+b;
+        b=a-b;
+        a=a-b;
+        
+       
+        System.out.println("After swapping:");
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+    }
+}
+//9.SWAPPING WITHOUT USING ARITHMETIC OPERATOR
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a=a^b;
+        b=a^b;
+        a=a^b;
+        
+       
+        System.out.println("After swapping:");
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+    }
+}
+//10
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++)
+	    arr[i]=sc.nextInt();
+	    for(int j=n-1;j>=0;j--)
+        System.out.println(arr[j]+" ");
+	}
+    
+}
+//11
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+
+        int sum = 0, count = 0;
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+
+            if (arr[i] % 2 == 0 && arr[i] % 3 == 0) {
+                sum = sum + arr[i];
+                count++;
+            }
+        }
+
+        if (count > 0) {
+            double avg = (double) sum / count;
+            System.out.printf("%.2f", avg);
+        } else {
+            System.out.println("No matching numbers");
+        }
+    }
+}
+//12
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i] = sc.nextInt();
+        int s=0;
+        int e=n-1;
+        while(s<e){
+            int temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+            }
+            for(int i=0;i<n;i++){
+                System.out.print(arr[i]+" ");
+            }
+    }
+//13
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        int key = sc.nextInt();
+
+        int found = 0;
+        int arr[] = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (arr[i] == key) {
+                found++;
+                break;
+            }
+        }
+
+        if (found != 0) {
+            System.out.println("Value is found");
+        } else {
+            System.out.println("Value is not found");
+        }
+    }
+}
+
 
 
 
