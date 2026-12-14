@@ -252,3 +252,103 @@ class Main{
          
     }
 }
+//17
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    String rev=" ";
+	    for(char ch:s.toCharArray()){
+	    
+	    if(ch==' '){
+	    System.out.print(rev+" ");
+	    rev="";}
+        else{
+        rev=ch+rev;
+        }}
+	    System.out.print(rev);
+        sc.close();
+
+	    
+	}
+}
+//18
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    String rev=" ";
+	    for(char ch:s.toCharArray()){
+	    
+	    if(ch==' '){
+	    System.out.print(rev+" ");
+	    rev="";}
+        else{
+        rev=ch+rev;
+        }}
+	    System.out.print(rev);
+        sc.close();
+
+	    
+	}
+	
+}
+//19
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s1=sc.nextLine();
+	    String s2=sc.nextLine();
+	    StringBuilder a=new StringBuilder(s1);
+	    a.append(s2);
+	    System.out.print(a);
+	    
+	    
+	}
+	
+}
+//20
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s1=sc.nextLine();
+	    int sr=sc.nextInt();
+	    int er=sc.nextInt();
+	    StringBuilder a=new StringBuilder(s1);
+	    a.delete(sr,er);
+	    System.out.print(a);
+	    
+	    
+	}
+	
+}
+//21
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s1=sc.nextLine();
+	    int i=sc.nextInt();
+	    
+	    StringBuilder a=new StringBuilder(s1);
+	    a.deleteCharAt(i);
+	    System.out.print(a);
+	    
+	    
+	}
+	
+}
+
+
+
+
+	
