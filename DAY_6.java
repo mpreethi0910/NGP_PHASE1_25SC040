@@ -184,6 +184,32 @@ public class Main
 		System.out.print(c+" ");
 	}
 }
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int a=sc.nextInt();
+	int b=sc.nextInt();
+	int c[][]=new int[a][b];
+	for(int i=0;i<a;i++){
+	    for(int j=0;j<b;j++){
+	        c[i][j]=sc.nextInt();
+	    }
+	}
+	for(int i=0;i<a;i++){
+	    for(int j=b-1;j>=0;j--){
+	        if(c[i][j]==0)
+	        System.out.print("1");
+	        else
+	        System.out.print("0");
+	        
+	    }
+	    System.out.println(" ");
+	}
+	
+	}
+}
 
 
 
