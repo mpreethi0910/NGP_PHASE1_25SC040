@@ -174,5 +174,53 @@ public static void main(String[] args) {
 	   obj.cube();
 	}
 }
+//perfect no
+import java.util.*;
+public class Main
+{
+    void ps(){
+        Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(i*i==n){
+            x=1;
+            System.out.print("perfect number");
+            break;
+            }}if(x==0)
+        System.out.print("not perfect square");
+        
+    
+    }
+	public static void main(String[] args) {
+		Main m=new Main();
+		m.ps();
+	}
+}
+//PERFECT CUBE
+import java.util.*;
+public class Main
+{
+    void ps(int n){
+        
+        int x=0;
+        for(int i=0;i*i*i<=n;i++){
+            if(i*i*i==n){
+            x=1;
+            System.out.print("perfect number");
+            break;
+            }}if(x==0)
+        System.out.print("not perfect square");
+        
+    
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+		Main m=new Main();
+		m.ps(n);
+	}
+}
+
 
 
