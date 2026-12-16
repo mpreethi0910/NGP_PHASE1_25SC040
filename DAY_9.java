@@ -130,4 +130,49 @@ class Main{
         obj.display();
     }
 }
+//SQUARE AND CUBE
+import java.util.*;
+public class Main
+{
+    int square;
+    int cube;
+    Main(int s,int c){
+        this.square=s;
+        this.cube=c;
+    }void display(){
+        System.out.println("Square:"+(square*square));
+        System.out.println("cube:"+(cube*cube*cube));
+    }
+	public static void main(String[] args) {
+	   Scanner sc=new Scanner(System.in);
+	   int s=sc.nextInt();
+	   int c=sc.nextInt();
+	   Main obj=new Main(s,c);
+	   obj.display();
+	}
+}
+//square and cube
+import java.util.*;
+public class Main
+{
+    int num;
+     
+    Main(int n){
+        this.num=n;
+    }void square(){
+        System.out.println("Square:"+(num*num));
+        
+    }void cube(){
+        System.out.println("cube:"+(num*num*num));
+    }
+public static void main(String[] args) {
+	   Scanner sc=new Scanner(System.in);
+	   int n=sc.nextInt();
+	   
+	   Main obj=new Main(n);
+	   obj.square();
+	   obj.cube();
+	}
+}
+
 
