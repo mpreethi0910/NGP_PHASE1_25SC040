@@ -107,3 +107,27 @@ class Main{
         obj.display();
     }
 }
+//SIMPLE INTERESTED
+import java.util.*;
+class Main{
+    int principle;
+    int rate;
+    int time;
+    Main(int p,int r,int t){
+        this.principle=p;
+        this.rate=r;
+        this.time=t;
+        
+    }void display(){
+        System.out.print("Simple Interested="+((principle*rate*time)/100));
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int p=sc.nextInt();
+        int r=sc.nextInt();
+        int t=sc.nextInt();
+        Main obj=new Main(p,r,t);
+        obj.display();
+    }
+}
+
