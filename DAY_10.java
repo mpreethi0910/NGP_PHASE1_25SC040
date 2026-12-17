@@ -226,6 +226,37 @@ Main.java:16: error: cannot assign a value to final variable a
        a=30;
        ^
 1 error
-
+//SUPER KEYWOORD
+class A{
+    int a=10;
+    A()
+    {
+        System.out.println("SUPER CLASS CONSTRUCTOR");
+    }
+    void display()
+    {
+        System.out.println("super class");
+    }
+}
+class B extends A{
+    int a=15;
+    B()
+    {
+        super();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display()
+    {
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("superclass variable:"+super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+}
 
 
