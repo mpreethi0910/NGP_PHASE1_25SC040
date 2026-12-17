@@ -82,4 +82,150 @@ public class Main
 	  
 	}
 }
+//bank account program
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+
+
+
+// FINAL CLASS
+final class A{
+    void display1()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display2()
+    {
+        System.out.println("Class B");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display2();
+        obj.display1();
+        A obj1=new A();
+        obj1.display1();
+    }
+}
+
+//ERROR:
+Main.java:7: error: cannot inherit from final A
+class B extends A{
+                ^
+1 error
+
+
+// FINAL METHOD
+class A{
+    final void display()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display()
+    {
+        System.out.println("Class B");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+        obj.display();
+        A obj1=new A();
+        obj1.display();
+    }
+}
+
+//ERROR
+Main.java:8: error: display() in B cannot override display() in A
+    void display()
+         ^
+  overridden method is final
+1 error
+
+
+// FINAL VARIABLE
+class A{
+    void display1()
+    {
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    void display2()
+    {
+        System.out.println("Class B");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       final int a=20;
+       a=30;
+       System.out.println(a);
+    }
+}
+
+
+
+//ERROR
+Main.java:16: error: cannot assign a value to final variable a
+       a=30;
+       ^
+1 error
+
+
 
