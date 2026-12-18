@@ -297,3 +297,136 @@ class Main {
 }
 
 
+import java.util.*;
+abstract class vehicle
+{
+    abstract void start();
+}  
+class Car extends vehicle{
+        void start()
+        {
+        System.out.println(" Car starts by using key");
+        }
+}
+class Bike extends vehicle{
+    void start()
+    {
+       System.out.println(" Bike starts by using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        // vehicle obj3=new vehicle();
+        // obj3.start();
+    }
+}
+
+
+import java.util.*;
+abstract class vehicle
+{
+    abstract void start();
+}  
+class Car extends vehicle{
+        void start()
+        {
+        System.out.println(" Car starts by using key");
+        }
+}
+class Bike extends vehicle{
+    void start()
+    {
+       System.out.println(" Bike starts by using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        vehicle obj3=new vehicle();
+         obj3.start();
+    }
+}
+Main.java:27: error: vehicle is abstract; cannot be instantiated
+        vehicle obj3=new vehicle();
+                     ^
+1 error
+
+
+import java.util.*;
+abstract class vehicle
+{
+    abstract void start();
+}  
+class Car extends vehicle{
+        void s()
+        {
+        System.out.println(" Car starts by using key");
+        }
+}
+class Bike extends vehicle{
+    void start()
+    {
+       System.out.println(" Bike starts by using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        Car obj1=new Car();
+        obj1.s();
+        Bike obj2=new Bike();
+        obj2.start();
+        //vehicle obj3=new vehicle();
+         //obj3.start();
+    }
+}
+Main.java:8: error: Car is not abstract and does not override abstract method start() in vehicle
+class Car extends vehicle{
+^
+1 error
+	interface camera{
+     void photo();
+}
+interface music{
+    void playsongs();
+}
+class vivo implements camera,music{
+     public void photo()
+        {
+            System.out.println("clarity is good");
+        }
+     public void playsongs(){
+        System.out.println("sound is clear without music");
+    }
+    
+}
+class Main{
+    public static void main (String[] args) {
+        vivo obj =new vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+    
+}
+
+An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+
