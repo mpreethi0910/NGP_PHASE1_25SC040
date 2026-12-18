@@ -78,3 +78,222 @@ class Main{
 	    
 	}
 }
+You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+import java.util.*;
+
+class Student {
+    String studentName;
+    int registerNumber;
+
+    Student(String n, int r) {
+        this.studentName = n;
+        this.registerNumber = r;
+    }
+
+    void calculateTotal(int m1, int m2) {
+        System.out.println("Total Marks: " + (m1 + m2));
+    }
+
+    void calculateTotal(int m1, int m2, int m3) {
+        System.out.println("Total Marks: " + (m1 + m2 + m3));
+    }
+
+    void calculateTotal(int m1, int m2, int m3, int m4) {
+        System.out.println("Total Marks: " + (m1 + m2 + m3 + m4));
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        String n = sc.nextLine();
+        System.out.println("enter your name: "+n);
+        
+        int r = sc.nextInt();
+        System.out.println("enter roll no: "+r);
+     
+
+        Student s = new Student(n, r);
+
+        int subjects = sc.nextInt();
+
+        int m1, m2, m3, m4;
+
+        switch (subjects) {
+
+            case 2:
+                m1 = sc.nextInt();
+                m2 = sc.nextInt();
+                s.calculateTotal(m1, m2);
+                break;
+
+            case 3:
+                m1 = sc.nextInt();
+                m2 = sc.nextInt();
+                m3 = sc.nextInt();
+                s.calculateTotal(m1, m2, m3);
+                break;
+
+            case 4:
+                m1 = sc.nextInt();
+                m2 = sc.nextInt();
+                m3 = sc.nextInt();
+                m4 = sc.nextInt();
+                s.calculateTotal(m1, m2, m3, m4);
+                break;
+
+            default:
+                System.out.println("Invalid number of subjects");
+        }
+
+        System.out.println("Student Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+    }
+}
+import java.util.*;
+class payment{
+    void pay(){
+        System.out.println("payment shoulld be processed in bank");
+    }
+    
+}class gpay extends payment{
+    void pay(){
+        System.out.println("PIN is required");
+        
+    }
+}class credit extends payment
+{
+    void pay(){
+        System.out.println("credit your amnt");
+    }
+}class Main{
+    public static void main (String[] args) {
+        System.out.println("++++++++++++METHODS OVERRIDING++++++++++");
+        payment g=new gpay();
+        g.pay();
+        payment c=new credit();
+        c.pay();
+        
+    }
+}
+A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+	
+import java.util.*;
+
+class Shape {
+    void calculatearea() {
+        System.out.println("Area");
+    }
+}
+
+class Circle extends Shape {
+    int r;
+
+    Circle(int r) {
+        this.r = r;
+    }
+
+    void calculatearea() {
+        double circle = 3.14 * r * r;
+        System.out.println("Circle Area: " + circle);
+    }
+}
+
+class Rectangle extends Shape {
+    int l, b;
+
+    Rectangle(int l, int b) {
+        this.l = l;
+        this.b = b;
+    }
+
+    void calculatearea() {
+        int rectangle = l * b;
+        System.out.println("Rectangle Area: " + rectangle);
+    }
+}
+
+class Triangle extends Shape {
+    int base, h;
+
+    Triangle(int base, int h) {
+        this.base = base;
+        this.h = h;
+    }
+
+    void calculatearea() {
+        double triangle = 0.5 * base * h;
+        System.out.println("Triangle Area: " + triangle);
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter radius:");
+        int r = sc.nextInt();
+
+        System.out.println("Enter length and breadth:");
+        int l = sc.nextInt();
+        int b = sc.nextInt();
+
+        System.out.println("Enter base and height:");
+        int base = sc.nextInt();
+        int h = sc.nextInt();
+
+        Shape s;
+
+        s = new Circle(r);
+        s.calculatearea();
+
+        s = new Rectangle(l, b);
+        s.calculatearea();
+
+        s = new Triangle(base, h);
+        s.calculatearea();
+    }
+}
+
+
