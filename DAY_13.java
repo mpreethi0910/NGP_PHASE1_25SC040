@@ -375,6 +375,139 @@ class Main{
         
     }
 }
+add()	    Adds an element
+remove()	Removes an element
+contains()	Checks whether an element exists
+size()	    Returns number of elements
+isEmpty()	Checks whether the set is empty
+first()	    Returns the first (smallest) element
+last()      Returns the last (largest) element
+pollFirst()	Removes and returns the smallest element
+pollLast()	Removes and returns the largest element
+higher()	Returns the next greater element
+lower()	    Returns the next smaller element
+ceiling()	Returns the smallest element greater than or equal to the given value
+floor()	    Returns the largest element less than or equal to the given value
+descendingSet()	Returns elements in descending order
+clear()	    Removes all elements
 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        TreeSet<Integer> ts = new TreeSet<>();
+
+        // add()
+        ts.add(30);
+        ts.add(10);
+        ts.add(50);
+        ts.add(20);
+        ts.add(40);
+
+        System.out.println("TreeSet: " + ts);
+
+        // first()
+        System.out.println("First: " + ts.first());
+
+        // last()
+        System.out.println("Last: " + ts.last());
+
+        // contains()
+        System.out.println("Contains 30: " + ts.contains(30));
+
+        // size()
+        System.out.println("Size: " + ts.size());
+
+        // higher()
+        System.out.println("Higher than 20: " + ts.higher(20));
+
+        // lower()
+        System.out.println("Lower than 30: " + ts.lower(30));
+
+        // ceiling()
+        System.out.println("Ceiling of 25: " + ts.ceiling(25));
+
+        // floor()
+        System.out.println("Floor of 25: " + ts.floor(25));
+
+        // descendingSet()
+        System.out.println("Descending: " + ts.descendingSet());
+
+        // remove()
+        ts.remove(30);
+        System.out.println("After remove: " + ts);
+    }
+}
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
 
 
