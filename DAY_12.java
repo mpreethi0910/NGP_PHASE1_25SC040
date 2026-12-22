@@ -342,5 +342,133 @@ System.out.println("Final Bill Amount: Rs. "+fa);
 
     }
 }
+import java.util.*;
 
+public class Main
+{
+    public static void main(String[] args) {
+
+        Vector<Integer> obj = new Vector<>();
+        Scanner sc = new Scanner(System.in);
+
+        int n, i;
+        n = sc.nextInt();
+
+        // 1. Add data to the Vector
+        for(i = 0; i < n; i++)
+            obj.add(sc.nextInt());
+
+        System.out.println(obj);
+
+        // 2. Add element to the first
+        obj.addFirst(20);
+        System.out.println(obj);
+
+        // 3. Add element to the last
+        obj.addLast(10);
+        System.out.println(obj);
+
+        // 4. Print element at particular index
+        System.out.println(obj.get(2));
+
+        // 5. Print first element
+        System.out.println(obj.getFirst());
+
+        // 6. Print last element
+        System.out.println(obj.getLast());
+
+        // 7. Change value at given index
+        System.out.println(obj.set(1, 20));
+
+        // 8. Remove element at particular index
+        System.out.println(obj.remove(2));
+
+        // 9. Remove first element
+        System.out.println(obj.removeFirst());
+
+        // 10. Remove last element
+        System.out.println(obj.removeLast());
+
+        // 11. Check whether element is present
+        System.out.println(obj.contains(5));
+
+        // 12. Return total number of elements
+        System.out.println(obj.size());
+
+        // 13. Remove all elements
+        obj.clear();
+
+        // 14. Check whether Vector is empty
+        System.out.println(obj.isEmpty());
+
+        // 15. Find first occurrence of element
+        System.out.println(obj.indexOf(10));
+
+        // 16. Find last occurrence of element
+        System.out.println(obj.lastIndexOf(10));
+    }
+}
+
+// 13. Stack Program
+import java.util.*;
+
+public class Main
+{
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        Stack<Integer> s = new Stack<>();
+
+        int n = sc.nextInt();
+
+        // 1. Push elements into Stack
+        for(int i = 0; i < n; i++) {
+            s.push(sc.nextInt());
+        }
+        System.out.println("1. Push elements: " + s);
+
+        // 2. Pop elements from Stack
+        System.out.println("2. Pop element: " + s.pop());
+        System.out.println("After Pop: " + s);
+
+        // 3. Push elements
+        s.push(10);
+        s.push(20);
+        s.push(30);
+        System.out.println("3. After Push: " + s);
+
+        // 4. Peek - Get top element
+        System.out.println("4. Peek: " + s.peek());
+
+        // 5. Check whether Stack is empty
+        System.out.println("5. Empty: " + s.empty());
+
+        // 6. Search an element
+        System.out.println("6. Search 20: " + s.search(20));
+
+        // 7. Add element
+        System.out.println("7. Add 10: " + s.add(10));
+        System.out.println("After Add: " + s);
+
+        // 8. Get element at particular index
+        System.out.println("8. Get index 1: " + s.get(1));
+
+        // 9. Set element at particular index
+        System.out.println("9. Set index 1 to 100: " + s.set(1, 100));
+        System.out.println("After Set: " + s);
+
+        // 10. Check whether element is present
+        System.out.println("10. Contains 30: " + s.contains(30));
+
+        // 11. Size of Stack
+        System.out.println("11. Size: " + s.size());
+
+        // 12. Remove all elements
+        s.clear();
+        System.out.println("12. After Clear: " + s);
+
+        // 13. Check empty
+        System.out.println("13. Is Empty: " + s.empty());
+    }
+}
 
