@@ -305,4 +305,42 @@ class Main{
         System.out.println(obj);
     }
 }
+import java.util.*;
+class Shopping
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+ArrayList<Integer> p=new ArrayList();
+int t=0;
+
+int n=obj.nextInt();
+System.out.println("Enter product price");
+for(int i=0;i<n;i++)
+p.add(obj.nextInt());
+System.out.println("Product Prices :");
+for(int pc:p)
+{
+    System.out.println(pc+" ");
+    t+=pc;
+}
+System.out.println();
+double d=0;
+if(t>=5000)
+d=20;
+else if(t>=3000)
+d=15;
+else if(t>=1000)
+d=10;
+else
+d=0;
+double da=d/100*t;
+double fa=t-da;
+System.out.println("Total Amount: Rs. "+t);
+System.out.println("Discount: "+d);
+System.out.println("Discount Amount: Rs. "+da);
+System.out.println("Final Bill Amount: Rs. "+fa);
+
+    }
+}
+
 
