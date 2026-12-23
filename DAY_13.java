@@ -511,3 +511,146 @@ q.add(30);
 q.clear();
 
 
+Method	Purpose
+add()	Adds an element
+offer()	Inserts an element
+peek()	Returns the first element
+poll()	Removes and returns the first element
+remove()	Removes an element
+size()	Returns number of elements
+isEmpty()	Checks whether queue is empty
+contains()	Checks whether element exists
+clear()	Removes all elements
+toArray()	Converts queue into array
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        // add()
+        pq.add(50);
+        pq.add(20);
+        pq.add(40);
+        pq.add(10);
+        pq.add(30);
+
+        System.out.println("PriorityQueue: " + pq);
+
+        // peek()
+        System.out.println("Peek: " + pq.peek());
+
+        // poll()
+        System.out.println("Poll: " + pq.poll());
+
+        // offer()
+        pq.offer(5);
+
+        System.out.println("After offer: " + pq);
+
+        // contains()
+        System.out.println("Contains 20: " + pq.contains(20));
+
+        // size()
+        System.out.println("Size: " + pq.size());
+
+        // remove()
+        pq.remove(40);
+
+        System.out.println("After remove: " + pq);
+
+        // isEmpty()
+        System.out.println("Is Empty: " + pq.isEmpty());
+
+        // Display elements in priority order
+        while (!pq.isEmpty()) {
+            System.out.println(pq.poll());
+        }
+    }
+}
+Important Inbuilt Methods
+Method	Purpose
+addFirst()	Adds element at the beginning
+addLast()	Adds element at the end
+offerFirst()	Inserts element at the beginning
+offerLast()	Inserts element at the end
+getFirst()	Returns first element
+getLast()	Returns last element
+peekFirst()	Returns first element without removing
+peekLast()	Returns last element without removing
+removeFirst()	Removes first element
+removeLast()	Removes last element
+pollFirst()	Removes and returns first element
+pollLast()	Removes and returns last element
+size()	Returns number of elements
+isEmpty()	Checks whether empty
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+
+        // addFirst()
+        dq.addFirst(10);
+        dq.addFirst(20);
+
+        // addLast()
+        dq.addLast(30);
+        dq.addLast(40);
+
+        System.out.println("ArrayDeque: " + dq);
+
+        // offerFirst()
+        dq.offerFirst(5);
+
+        // offerLast()
+        dq.offerLast(50);
+
+        System.out.println("After Offer: " + dq);
+
+        // getFirst()
+        System.out.println("First: " + dq.getFirst());
+
+        // getLast()
+        System.out.println("Last: " + dq.getLast());
+
+        // peekFirst()
+        System.out.println("Peek First: " + dq.peekFirst());
+
+        // peekLast()
+        System.out.println("Peek Last: " + dq.peekLast());
+
+        // removeFirst()
+        dq.removeFirst();
+
+        // removeLast()
+        dq.removeLast();
+
+        System.out.println("After Remove: " + dq);
+
+        // pollFirst()
+        System.out.println("Poll First: " + dq.pollFirst());
+
+        // pollLast()
+        System.out.println("Poll Last: " + dq.pollLast());
+
+        // contains()
+        System.out.println("Contains 30: " + dq.contains(30));
+
+        // size()
+        System.out.println("Size: " + dq.size());
+
+        // isEmpty()
+        System.out.println("Is Empty: " + dq.isEmpty());
+
+        // clear()
+        dq.clear();
+
+        System.out.println("After Clear: " + dq);
+    }
+}
+
