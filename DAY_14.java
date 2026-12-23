@@ -90,6 +90,36 @@ public static void main(String[] args) {
 		 }
 	}
 }
+//*******
+import java.util.*;
+class  Main{
+    static void fun(int n){
+        if(n==0)
+        return ;
+        fun (n-1);
+        fun(n-1);
+        System.out.print("*");
+    }
+    public static void main(String[] args){
+        fun(3);
+    }
+} 
+//product of each digit
+import java.util.*;
+class  Main{
+    static int dig(int n){
+        if(n==0)
+        return 1;
+        int res=dig(n/10);
+        return res*(n%10);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int ans=dig(n);
+        System.out.println("product of each digit:"+ans);
+    }
+} 
 
 
 
