@@ -1,3 +1,4 @@
+//sum of the given element
 import java.util.*;
 class Main{
     static int sum(int a[],int n){
@@ -15,6 +16,7 @@ class Main{
         System.out.println(sum(a,n));
     }
 }
+//max 
 import java.util.*;
 class Main{
     static int max(int a[],int n){
